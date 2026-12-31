@@ -1,6 +1,6 @@
 cask "arto" do
-  version "0.52.0"
-  sha256 "ec587ae77cbf610b1c9a5166e121ae5f54b2c1f83a916aef6981c425e39b4dd4"
+  version "0.53.0"
+  sha256 "16d4564261783f9f4721788b5cf72b06e517aebc25a16d83177265ea7d76c8c8"
 
   url "https://github.com/arto-app/Arto/releases/download/v#{version}/Arto_#{version}_aarch64.dmg"
   name "Arto"
